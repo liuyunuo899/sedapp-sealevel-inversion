@@ -1,0 +1,2 @@
+﻿stage,J,misfit,reg,calls,runtime_s,stop_reason,attempted_iterations
+zero,42765.93094614795,20910.281363957933,21855.649582190017,71,18.267019099992467,stalled_no_accepted_step,5

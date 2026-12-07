@@ -1,0 +1,18 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.spyproject/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated demo output (not paper evidence)
+src/example_output/
+# Keep archived CSV, NPZ, JSON, PNG and PDF files under version control.
+
+supplementary_experiments/figures/

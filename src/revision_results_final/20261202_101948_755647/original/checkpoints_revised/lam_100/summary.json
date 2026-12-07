@@ -1,0 +1,22 @@
+{
+  "case": "lam_100",
+  "kernel": "original",
+  "noise_sigma": 0.5104191758991182,
+  "lambda_value": 100.0,
+  "penalty": "H1",
+  "method": "multistart_GN_restart_poll",
+  "selected_start": "constant_plus20",
+  "J": 15812.13997020619,
+  "misfit": 8052.956429037125,
+  "reg": 7759.183541169064,
+  "roughness": 155.18367082338128,
+  "rmse": 8.859292326038775,
+  "corr": 0.8702672658458521,
+  "forward_calls": 1787,
+  "selected_path_calls": 800,
+  "screening_calls": 1058,
+  "runtime": 460.23767030000454,
+  "stop": "evaluation_budget",
+  "optimality_certified": false,
+  "residual_rms": 6.345453659525505
+}

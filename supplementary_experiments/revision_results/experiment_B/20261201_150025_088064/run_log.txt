@@ -1,0 +1,33 @@
+[15:00:25] Output: F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_B\20261201_150025_088064; SMOKE=False
+[15:00:25] Trace equivalence truth: True, J=206.61177516
+[15:00:26] Trace equivalence archive: True, J=4741.16222225
+[15:00:26] Scan truth_uniform: 81 points
+[15:00:46] Scan truth_knot_01: 61 points
+[15:01:02] Scan truth_knot_06: 61 points
+[15:01:17] Scan truth_knot_12: 61 points
+[15:01:33] Scan archive_uniform: 81 points
+[15:01:54] Scan archive_knot_01: 61 points
+[15:02:09] Scan archive_knot_06: 61 points
+[15:02:25] Scan archive_knot_12: 61 points
+[15:02:41] Scan truth_uniform_refined: 21 points
+[15:02:46] Scan archive_uniform_refined: 21 points
+[15:03:38] FD finished truth
+[15:04:24] FD finished archive
+[15:04:24] GN start constant_minus20
+[15:04:40] GN end constant_minus20: J=302483.575524, RMSE=28.260695, relative_objective_decrease_below_1e-5
+[15:04:40] GN start constant_plus20
+[15:05:27] GN end constant_plus20: J=22294.359357, RMSE=26.831021, relative_objective_decrease_below_1e-5
+[15:05:27] GN start random_smooth_01
+[15:05:51] GN end random_smooth_01: J=159880.434481, RMSE=39.332286, relative_objective_decrease_below_1e-5
+[15:05:51] GN start random_smooth_02
+[15:06:07] GN end random_smooth_02: J=77161.558451, RMSE=13.257328, relative_objective_decrease_below_1e-5
+[15:06:07] GN start random_smooth_03
+[15:06:51] GN end random_smooth_03: J=1547.047156, RMSE=1.802727, relative_objective_decrease_below_1e-5
+[15:06:51] GN start random_smooth_04
+[15:07:28] GN end random_smooth_04: J=29918.094669, RMSE=13.071078, relative_objective_decrease_below_1e-5
+[15:07:28] GN start random_smooth_05
+[15:07:50]     [random_smooth_05] GN stalled at iter 5 (mu=2.7e+01)
+[15:07:50] GN end random_smooth_05: J=55271.691089, RMSE=12.784287, stalled_no_accepted_step
+[15:07:50] GN start random_smooth_06
+[15:08:41] GN end random_smooth_06: J=77492.087602, RMSE=14.895236, iteration_limit
+[15:08:44] Completed {'mode': 'full', 'instrumentation_pass': True, 'truth_J': 206.61177515617004, 'archive_J': 4741.1622222471515, 'scan_points': 570, 'adjacent_pairs': 560, 'mouth_change_pairs': 298, 'blind_starts': 8, 'best_blind_J': 1547.0471564834575, 'best_blind_case': 'random_smooth_03', 'total_forward_calls': 1907, 'note': 'Directional scans and transition associations do not establish causation or global optimality.'}

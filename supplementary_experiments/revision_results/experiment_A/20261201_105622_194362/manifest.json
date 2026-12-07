@@ -1,0 +1,24 @@
+{
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "F:\\conda_envs\\kt-env\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "matplotlib": "3.10.3",
+  "lambda_value": 0.001,
+  "maxiter": 14,
+  "fd_eps": 3.0,
+  "seed": 42,
+  "noise_order": [
+    0.01,
+    0.03,
+    0.05
+  ],
+  "near_truth_definition": "uniform offsets +3 m and -3 m at all 12 knots; diagnostic only",
+  "hashes": {
+    "inversion.py": "d337c6767c19352e6fba86fd10255bb9b42d065498209da91cc16362bc61b970",
+    "sedapp_py.py": "14b0682753f7b05c44d211af5d2201193dac8382e0b608692e70705944b12e57",
+    "checkpoints/truth.npz": "5f3ea5bda53a4c4214e6a3998ca0691ed3e9d9fe26886798d81e8d3077060e9e",
+    "checkpoints/lam_0.001.npz": "df1e21198b0f38aa4d0e8a673c5edd0bb11c3da99e19b2f2654402758f2a87af"
+  }
+}

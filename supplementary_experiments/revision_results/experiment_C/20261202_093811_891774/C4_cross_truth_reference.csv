@@ -1,0 +1,5 @@
+﻿kernel,data,truth_misfit,truth_J
+original,original,206.45621013845613,206.61177515617004
+original,matched_alternative,7651.849402276974,7652.004967294688
+source_crossing,original,6565.213246476082,6565.368811493796
+source_crossing,matched_alternative,206.45621013846159,206.6117751561755

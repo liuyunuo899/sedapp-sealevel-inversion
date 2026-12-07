@@ -1,0 +1,12 @@
+{
+  "truth_max_abs_difference_m": 4.547473508864641e-13,
+  "truth_consistency_pass": true,
+  "archived_objective_match": true,
+  "archived_J": 4741.162222247204,
+  "truth_J": 206.61177515617004,
+  "archive_recomputed_J": 4741.162222247151,
+  "lower_feasible_truth_J": true,
+  "zero_start_J": 4741.162222247041,
+  "zero_start_minus_archive_J": -1.6279955161735415e-10,
+  "zero_start_archive_knot_rmse_m": 8.829692242808816e-13
+}

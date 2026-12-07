@@ -1,0 +1,55 @@
+[15:45:09] C0 passed: truth J=206.61177516; archive J=4741.16222225
+[15:45:56] C1 profiles truth complete
+[15:46:44] C1 profiles archive complete
+[15:47:36] pattern_zero: J=74710.263735, RMSE=14.47389, calls=196, evaluation_budget
+[15:48:28] pattern_constant_minus20: J=305098.261457, RMSE=27.80734, calls=196, evaluation_budget
+[15:49:19] pattern_constant_plus20: J=99406.118784, RMSE=15.97823, calls=196, evaluation_budget
+[15:50:12] pattern_random_smooth_01: J=191846.146112, RMSE=25.51403, calls=196, evaluation_budget
+[15:51:04] pattern_random_smooth_02: J=70539.698041, RMSE=13.65215, calls=196, evaluation_budget
+[15:51:55] pattern_random_smooth_03: J=102871.535458, RMSE=22.05623, calls=196, evaluation_budget
+[15:52:46] pattern_random_smooth_04: J=65625.356030, RMSE=13.36175, calls=196, evaluation_budget
+[15:53:38] pattern_random_smooth_05: J=247546.569641, RMSE=24.39691, calls=196, evaluation_budget
+[15:54:30] pattern_random_smooth_06: J=307731.237495, RMSE=32.41652, calls=196, evaluation_budget
+[15:54:30] original_beam_4 knot 1/12: prefix J=1.9719, retained=4
+[15:54:35] original_beam_4 knot 2/12: prefix J=23.8288, retained=4
+[15:54:43] original_beam_4 knot 3/12: prefix J=38.0570, retained=4
+[15:54:57] original_beam_4 knot 4/12: prefix J=55.3860, retained=4
+[15:55:16] original_beam_4 knot 5/12: prefix J=69.6431, retained=4
+[15:55:42] original_beam_4 knot 6/12: prefix J=458.6078, retained=4
+[15:56:15] original_beam_4 knot 7/12: prefix J=1223.3589, retained=4
+[15:56:56] original_beam_4 knot 8/12: prefix J=1329.3852, retained=4
+[15:57:36] original_beam_4 knot 9/12: prefix J=1587.6101, retained=4
+[15:58:25] original_beam_4 knot 10/12: prefix J=1700.8006, retained=4
+[15:59:19] original_beam_4 knot 11/12: prefix J=7163.4906, retained=4
+[16:00:20] original_beam_4 knot 12/12: prefix J=12880.9093, retained=4
+[16:00:21] original_beam_4: J=12880.909341, RMSE=17.23114, calls=2671, beam_complete_not_global_certificate
+[16:01:54] original_beam_4_polished: J=2316.663325, RMSE=12.09576, calls=361, evaluation_budget
+[16:01:54] original_beam_8 knot 1/12: prefix J=1.9719, retained=8
+[16:02:03] original_beam_8 knot 2/12: prefix J=23.8288, retained=8
+[16:02:19] original_beam_8 knot 3/12: prefix J=38.0570, retained=8
+[16:02:50] original_beam_8 knot 4/12: prefix J=55.3860, retained=8
+[16:03:27] original_beam_8 knot 5/12: prefix J=69.6431, retained=8
+[16:04:18] original_beam_8 knot 6/12: prefix J=458.0927, retained=8
+[16:05:23] original_beam_8 knot 7/12: prefix J=1222.8439, retained=8
+[16:06:45] original_beam_8 knot 8/12: prefix J=1328.8701, retained=8
+[16:08:05] original_beam_8 knot 9/12: prefix J=1587.0950, retained=8
+[16:09:41] original_beam_8 knot 10/12: prefix J=1700.2855, retained=8
+[16:11:28] original_beam_8 knot 11/12: prefix J=7118.0945, retained=8
+[16:13:28] original_beam_8 knot 12/12: prefix J=12679.6766, retained=8
+[16:13:29] original_beam_8: J=12679.676594, RMSE=17.15135, calls=5313, beam_complete_not_global_certificate
+[16:15:02] original_beam_8_polished: J=2254.339524, RMSE=12.07536, calls=361, evaluation_budget
+[16:15:02] alt_beam_4 knot 1/12: prefix J=1.9719, retained=4
+[16:15:07] alt_beam_4 knot 2/12: prefix J=24.7225, retained=4
+[16:15:15] alt_beam_4 knot 3/12: prefix J=39.6271, retained=4
+[16:15:29] alt_beam_4 knot 4/12: prefix J=56.8727, retained=4
+[16:15:48] alt_beam_4 knot 5/12: prefix J=71.1299, retained=4
+[16:16:12] alt_beam_4 knot 6/12: prefix J=568.2326, retained=4
+[16:16:45] alt_beam_4 knot 7/12: prefix J=853.6010, retained=4
+[16:17:27] alt_beam_4 knot 8/12: prefix J=1045.5227, retained=4
+[16:18:07] alt_beam_4 knot 9/12: prefix J=1067.6787, retained=4
+[16:18:55] alt_beam_4 knot 10/12: prefix J=1094.0250, retained=4
+[16:19:43] alt_beam_4 knot 11/12: prefix J=1108.9212, retained=4
+[16:20:42] alt_beam_4 knot 12/12: prefix J=1130.8226, retained=4
+[16:20:43] alt_beam_4: J=1130.822603, RMSE=7.60172, calls=2644, beam_complete_not_global_certificate
+[16:22:18] alt_beam_4_polished: J=235.866742, RMSE=1.22802, calls=361, evaluation_budget
+[16:22:19] Completed {'mode': 'full', 'original_truth_J': 206.61177515617004, 'archive_J': 4741.162222247204, 'best_original': {'case': 'original_beam_8_polished', 'kernel': 'original', 'data': 'original', 'initial_J': 12679.67659430749, 'final_misfit': 2254.062376261457, 'final_reg': 0.27714795548747345, 'final_J': 2254.3395242169445, 'rmse_m': 12.075363059183903, 'forward_calls': 361, 'simulated_steps': 18050, 'full_run_equivalent_steps': 361.0, 'search_runtime_s': 93.0039562999882, 'stop_reason': 'evaluation_budget', 'original_recheck_max_error': 0.0}, 'alternative_truth_J': 206.6117751561755, 'best_alternative': {'case': 'alt_beam_4_polished', 'kernel': 'source_crossing', 'data': 'matched_alternative', 'initial_J': 1130.8226025755919, 'final_misfit': 235.7044252495099, 'final_reg': 0.16231697180477847, 'final_J': 235.8667422213147, 'rmse_m': 1.2280157662417892, 'forward_calls': 361, 'simulated_steps': 18050, 'full_run_equivalent_steps': 361.0, 'search_runtime_s': 94.31051170000865, 'stop_reason': 'evaluation_budget', 'original_recheck_max_error': None}, 'alternative_truth_vs_original_clean_rms': 2.8916356009389226, 'counts': {'original': {'calls': 10693, 'steps': 350676}, 'source_crossing': {'calls': 3190, 'steps': 97659}}, 'note': 'Feasible values, not global optimality certificates. Alternative matched twin is separate. Step equivalents are not runtime equivalents.'}

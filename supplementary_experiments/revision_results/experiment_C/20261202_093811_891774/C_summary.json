@@ -1,0 +1,243 @@
+{
+  "version": 2,
+  "mode": "full",
+  "best_by_kernel_and_data": {
+    "original__original": {
+      "case": "original_bestB_continuation",
+      "kernel": "original",
+      "data": "original",
+      "method": "multiscale_poll",
+      "origin": "new",
+      "initial_J": 1373.9149370396276,
+      "final_misfit": 256.3782729794781,
+      "final_reg": 0.16372886971194617,
+      "final_J": 256.54200184919006,
+      "rmse_m": 0.5939474819602775,
+      "forward_calls": 600,
+      "simulated_steps": 30000,
+      "full_run_equivalent_steps": 600.0,
+      "search_runtime_s": 156.90553010001895,
+      "stop_reason": "evaluation_budget",
+      "accepted_iterations": null,
+      "attempted_iterations": null,
+      "normalized_residual_rms": 1.1322064144392534,
+      "original_recheck_max_error": 0.0
+    },
+    "source_crossing__matched_alternative": {
+      "case": "alt_beam_gn_refine",
+      "kernel": "source_crossing",
+      "data": "matched_alternative",
+      "method": "GN",
+      "origin": "new",
+      "initial_J": 235.86674222131467,
+      "final_misfit": 200.89446633457527,
+      "final_reg": 0.15850138695749175,
+      "final_J": 201.05296772153275,
+      "rmse_m": 0.22791198982637578,
+      "forward_calls": 61,
+      "simulated_steps": 3050,
+      "full_run_equivalent_steps": 61.0,
+      "search_runtime_s": 15.742006499989657,
+      "stop_reason": "stalled_no_accepted_step",
+      "accepted_iterations": 3,
+      "attempted_iterations": 4,
+      "normalized_residual_rms": 1.0022336711929392,
+      "original_recheck_max_error": null
+    },
+    "source_crossing__original": {
+      "case": "cross_alt_on_original_refine",
+      "kernel": "source_crossing",
+      "data": "original",
+      "method": "multiscale_poll",
+      "origin": "new",
+      "initial_J": 1858.066769251863,
+      "final_misfit": 1835.1282968694754,
+      "final_reg": 0.15299471338689202,
+      "final_J": 1835.2812915828624,
+      "rmse_m": 2.8822114215515837,
+      "forward_calls": 360,
+      "simulated_steps": 18000,
+      "full_run_equivalent_steps": 360.0,
+      "search_runtime_s": 93.04329210001742,
+      "stop_reason": "evaluation_budget",
+      "accepted_iterations": null,
+      "attempted_iterations": null,
+      "normalized_residual_rms": 3.029132133854081,
+      "original_recheck_max_error": null
+    }
+  },
+  "original_truth_J": 206.61177515617004,
+  "archive_J": 4741.162222247204,
+  "alternative_truth_J": 206.6117751561755,
+  "alternative_truth_vs_original_clean_rms": 2.8916356009389226,
+  "paired_GN": [
+    {
+      "start": "zero",
+      "original_J": 4741.162222247041,
+      "alternative_J": 206.85446402008847,
+      "original_rmse_m": 7.17972945993673,
+      "alternative_rmse_m": 0.23133969175689817,
+      "original_calls": 195,
+      "alternative_calls": 183,
+      "original_stop": "iteration_limit",
+      "alternative_stop": "iteration_limit"
+    },
+    {
+      "start": "constant_minus20",
+      "original_J": 302483.57552411105,
+      "alternative_J": 201.81519034324617,
+      "original_rmse_m": 28.260695371365887,
+      "alternative_rmse_m": 0.252020501015203,
+      "original_calls": 60,
+      "alternative_calls": 186,
+      "original_stop": "relative_objective_decrease_below_1e-5",
+      "alternative_stop": "iteration_limit"
+    },
+    {
+      "start": "constant_plus20",
+      "original_J": 22294.35935734564,
+      "alternative_J": 202.61423897831824,
+      "original_rmse_m": 26.831020663260762,
+      "alternative_rmse_m": 0.19722216537953657,
+      "original_calls": 182,
+      "alternative_calls": 136,
+      "original_stop": "relative_objective_decrease_below_1e-5",
+      "alternative_stop": "stalled_no_accepted_step"
+    },
+    {
+      "start": "random_smooth_01",
+      "original_J": 159880.4344811119,
+      "alternative_J": 201.77032796029434,
+      "original_rmse_m": 39.33228601622913,
+      "alternative_rmse_m": 0.2488121550557144,
+      "original_calls": 87,
+      "alternative_calls": 185,
+      "original_stop": "relative_objective_decrease_below_1e-5",
+      "alternative_stop": "iteration_limit"
+    },
+    {
+      "start": "random_smooth_02",
+      "original_J": 77161.55845072627,
+      "alternative_J": 206.15306343021413,
+      "original_rmse_m": 13.257327606722452,
+      "alternative_rmse_m": 0.22459765049660876,
+      "original_calls": 62,
+      "alternative_calls": 149,
+      "original_stop": "relative_objective_decrease_below_1e-5",
+      "alternative_stop": "stalled_no_accepted_step"
+    },
+    {
+      "start": "random_smooth_03",
+      "original_J": 1547.0471564834575,
+      "alternative_J": 201.66819913382741,
+      "original_rmse_m": 1.802727143072401,
+      "alternative_rmse_m": 0.2604805413257832,
+      "original_calls": 169,
+      "alternative_calls": 162,
+      "original_stop": "relative_objective_decrease_below_1e-5",
+      "alternative_stop": "stalled_no_accepted_step"
+    },
+    {
+      "start": "random_smooth_04",
+      "original_J": 29918.094669027298,
+      "alternative_J": 201.6856112004604,
+      "original_rmse_m": 13.07107776680053,
+      "alternative_rmse_m": 0.2603411400111016,
+      "original_calls": 142,
+      "alternative_calls": 175,
+      "original_stop": "relative_objective_decrease_below_1e-5",
+      "alternative_stop": "stalled_no_accepted_step"
+    },
+    {
+      "start": "random_smooth_05",
+      "original_J": 55271.69108925791,
+      "alternative_J": 211.49449686268665,
+      "original_rmse_m": 12.784287169745797,
+      "alternative_rmse_m": 0.29229440436382503,
+      "original_calls": 84,
+      "alternative_calls": 185,
+      "original_stop": "stalled_no_accepted_step",
+      "alternative_stop": "iteration_limit"
+    },
+    {
+      "start": "random_smooth_06",
+      "original_J": 77492.08760184595,
+      "alternative_J": 201.81316354147748,
+      "original_rmse_m": 14.895236040142267,
+      "alternative_rmse_m": 0.2627434134691231,
+      "original_calls": 195,
+      "alternative_calls": 188,
+      "original_stop": "iteration_limit",
+      "alternative_stop": "stalled_no_accepted_step"
+    }
+  ],
+  "chain_costs": [
+    {
+      "case": "original_bestB_continuation",
+      "stages": "original_gn_random_smooth_03 + original_bestB_gn_restart + original_bestB_continuation",
+      "total_forward_calls": 870,
+      "total_simulated_steps": 43500,
+      "total_search_runtime_s": 226.96150305547053,
+      "note": "Selected B start cost excludes other B starts; full selection cost is larger. Stage costs exclude final audit calls; runtime across runs is descriptive."
+    },
+    {
+      "case": "alt_beam_gn_refine",
+      "stages": "pilot_alt_beam_4 + pilot_alt_beam_4_polished + alt_beam_gn_refine",
+      "total_forward_calls": 3066,
+      "total_simulated_steps": 91459,
+      "total_search_runtime_s": 450.7434542999981,
+      "note": "Selected B start cost excludes other B starts; full selection cost is larger. Stage costs exclude final audit calls; runtime across runs is descriptive."
+    },
+    {
+      "case": "pilot_original_beam_8_polished",
+      "stages": "pilot_original_beam_8 + pilot_original_beam_8_polished",
+      "total_forward_calls": 5674,
+      "total_simulated_steps": 162219,
+      "total_search_runtime_s": 786.7626870999811,
+      "note": "Selected B start cost excludes other B starts; full selection cost is larger. Stage costs exclude final audit calls; runtime across runs is descriptive."
+    },
+    {
+      "case": "pilot_alt_beam_4_polished",
+      "stages": "pilot_alt_beam_4 + pilot_alt_beam_4_polished",
+      "total_forward_calls": 3005,
+      "total_simulated_steps": 88409,
+      "total_search_runtime_s": 435.00144780000846,
+      "note": "Selected B start cost excludes other B starts; full selection cost is larger. Stage costs exclude final audit calls; runtime across runs is descriptive."
+    },
+    {
+      "case": "cross_alt_on_original_refine",
+      "stages": "original_gn_random_smooth_03 + cross_alt_on_original_bestB + cross_alt_on_original_refine",
+      "total_forward_calls": 575,
+      "total_simulated_steps": 28750,
+      "total_search_runtime_s": 148.76972525546444,
+      "note": "Selected B start cost excludes other B starts; full selection cost is larger. Stage costs exclude final audit calls; runtime across runs is descriptive."
+    },
+    {
+      "case": "original_bestB_continuation_all_B_selection",
+      "stages": "original_gn_constant_minus20 + original_gn_constant_plus20 + original_gn_random_smooth_01 + original_gn_random_smooth_02 + original_gn_random_smooth_03 + original_gn_random_smooth_04 + original_gn_random_smooth_05 + original_gn_random_smooth_06 + original_bestB_gn_restart + original_bestB_continuation",
+      "total_forward_calls": 1682,
+      "total_simulated_steps": 84100,
+      "total_search_runtime_s": 438.2540445593768,
+      "note": "Includes all eight B selection runs; excludes audit calls."
+    },
+    {
+      "case": "cross_alt_on_original_refine_all_B_selection",
+      "stages": "original_gn_constant_minus20 + original_gn_constant_plus20 + original_gn_random_smooth_01 + original_gn_random_smooth_02 + original_gn_random_smooth_03 + original_gn_random_smooth_04 + original_gn_random_smooth_05 + original_gn_random_smooth_06 + cross_alt_on_original_bestB + cross_alt_on_original_refine",
+      "total_forward_calls": 1387,
+      "total_simulated_steps": 69350,
+      "total_search_runtime_s": 360.0622667593707,
+      "note": "Includes all eight B selection runs; excludes audit calls."
+    }
+  ],
+  "new_forward_counts": {
+    "original": {
+      "calls": 1315,
+      "steps": 64853
+    },
+    "source_crossing": {
+      "calls": 2542,
+      "steps": 127100
+    }
+  },
+  "note": "No global certificate. All objective comparisons must use the same kernel and observations, or explicitly identify separate matched twins. No physical validation of modified river-mouth rule."
+}

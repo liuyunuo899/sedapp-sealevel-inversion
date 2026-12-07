@@ -1,0 +1,50 @@
+{
+  "mode": "full",
+  "original_truth_J": 206.61177515617004,
+  "archive_J": 4741.162222247204,
+  "best_original": {
+    "case": "original_beam_8_polished",
+    "kernel": "original",
+    "data": "original",
+    "initial_J": 12679.67659430749,
+    "final_misfit": 2254.062376261457,
+    "final_reg": 0.27714795548747345,
+    "final_J": 2254.3395242169445,
+    "rmse_m": 12.075363059183903,
+    "forward_calls": 361,
+    "simulated_steps": 18050,
+    "full_run_equivalent_steps": 361.0,
+    "search_runtime_s": 93.0039562999882,
+    "stop_reason": "evaluation_budget",
+    "original_recheck_max_error": 0.0
+  },
+  "alternative_truth_J": 206.6117751561755,
+  "best_alternative": {
+    "case": "alt_beam_4_polished",
+    "kernel": "source_crossing",
+    "data": "matched_alternative",
+    "initial_J": 1130.8226025755919,
+    "final_misfit": 235.7044252495099,
+    "final_reg": 0.16231697180477847,
+    "final_J": 235.8667422213147,
+    "rmse_m": 1.2280157662417892,
+    "forward_calls": 361,
+    "simulated_steps": 18050,
+    "full_run_equivalent_steps": 361.0,
+    "search_runtime_s": 94.31051170000865,
+    "stop_reason": "evaluation_budget",
+    "original_recheck_max_error": null
+  },
+  "alternative_truth_vs_original_clean_rms": 2.8916356009389226,
+  "counts": {
+    "original": {
+      "calls": 10693,
+      "steps": 350676
+    },
+    "source_crossing": {
+      "calls": 3190,
+      "steps": 97659
+    }
+  },
+  "note": "Feasible values, not global optimality certificates. Alternative matched twin is separate. Step equivalents are not runtime equivalents."
+}

@@ -1,0 +1,20 @@
+Using C v2: F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_C\20261202_093811_891774
+D1 original: 264 wet, 136 dry; identity error 7.11e-15 m
+D1 source_crossing: 255 wet, 145 dry; identity error 7.11e-15 m
+original | truth_reference: knot RMSE=0.000000 m; forward J=206.611775
+original | oracle_clean: knot RMSE=0.000000 m; forward J=206.611775
+original | oracle_noisy: knot RMSE=0.151380 m; forward J=204.423383
+original | oracle_observed_positive: knot RMSE=8.834430 m; forward J=99476.392274
+original | oracle_observed_2sigma: knot RMSE=0.282010 m; forward J=239.558214
+original | zero_proxy_observed_2sigma: knot RMSE=3.407476 m; forward J=85136.650684
+original | archived_GN: knot RMSE=7.179729 m; forward J=4741.162222
+original | original_bestB_continuation: knot RMSE=0.593947 m; forward J=256.542002
+source_crossing | truth_reference: knot RMSE=0.000000 m; forward J=206.611775
+source_crossing | oracle_clean: knot RMSE=0.000000 m; forward J=206.611775
+source_crossing | oracle_noisy: knot RMSE=0.272774 m; forward J=206.243916
+source_crossing | oracle_observed_positive: knot RMSE=9.107790 m; forward J=25409.116678
+source_crossing | oracle_observed_2sigma: knot RMSE=0.258283 m; forward J=207.519034
+source_crossing | zero_proxy_observed_2sigma: knot RMSE=3.530881 m; forward J=57170.390550
+source_crossing | alt_gn_zero: knot RMSE=0.231340 m; forward J=206.854464
+source_crossing | alt_gn_random_smooth_03: knot RMSE=0.260481 m; forward J=201.668199
+Experiment D complete: F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_D\20261202_100543_946881

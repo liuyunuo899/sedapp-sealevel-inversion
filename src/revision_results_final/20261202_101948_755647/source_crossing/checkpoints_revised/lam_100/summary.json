@@ -1,0 +1,22 @@
+{
+  "case": "lam_100",
+  "kernel": "source_crossing",
+  "noise_sigma": 0.4759979222915987,
+  "lambda_value": 100.0,
+  "penalty": "H1",
+  "method": "zero_start_GN",
+  "selected_start": "zero",
+  "J": 9608.2498108777,
+  "misfit": 2381.289853703227,
+  "reg": 7226.959957174474,
+  "roughness": 144.53919914348947,
+  "rmse": 6.477587679066106,
+  "corr": 0.9535900947011748,
+  "forward_calls": 194,
+  "selected_path_calls": 194,
+  "screening_calls": 194,
+  "runtime": 49.95072910000454,
+  "stop": "iteration_limit",
+  "optimality_certified": false,
+  "residual_rms": 3.4505723102865318
+}

@@ -1,0 +1,19 @@
+[10:56:22] Output: F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_A\20261201_105622_194362
+[10:56:22] Truth forward vs archived clean: max abs difference=4.54747350886e-13 m; pass=True
+[10:56:22] Noise 1%: realized=180.944027, truth misfit=180.944027, J=181.099592
+[10:56:22] Noise 3%: realized=206.456210, truth misfit=206.456210, J=206.611775
+[10:56:22] Noise 5%: realized=195.248142, truth misfit=195.248142, J=195.403707
+[10:56:22] truth: misfit=206.456210, reg=0.155565, J=206.611775
+[10:56:22] archived_solution: misfit=4741.051452, reg=0.110771, J=4741.162222
+[10:56:22] Archived J=4741.162222247; recomputation match=True
+[10:56:22] Start zero_start; initial RMSE=17.751035 m
+[10:57:12] End zero_start: J=4741.162222, RMSE=7.179729 m, iteration_limit, calls=195
+[10:57:12] Start truth_start; initial RMSE=0.000000 m
+[10:57:25]     [truth_start] GN stalled at iter 2 (mu=1.7e+06)
+[10:57:25] End truth_start: J=206.592602, RMSE=0.011585 m, stalled_no_accepted_step, calls=49
+[10:57:25] Start truth_plus_3m; initial RMSE=3.000000 m
+[10:58:15] End truth_plus_3m: J=13058.703351, RMSE=3.642099 m, iteration_limit, calls=196
+[10:58:15] Start truth_minus_3m; initial RMSE=3.000000 m
+[10:58:48] End truth_minus_3m: J=1052.806126, RMSE=2.725708 m, relative_objective_decrease_below_1e-5, calls=128
+[10:58:51] EXPERIMENT A COMPLETE. No global optimality or algorithmic convergence is inferred from success=True.
+[10:58:51] Results: F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_A\20261201_105622_194362

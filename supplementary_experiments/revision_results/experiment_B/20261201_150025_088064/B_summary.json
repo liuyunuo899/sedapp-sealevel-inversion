@@ -1,0 +1,14 @@
+{
+  "mode": "full",
+  "instrumentation_pass": true,
+  "truth_J": 206.61177515617004,
+  "archive_J": 4741.1622222471515,
+  "scan_points": 570,
+  "adjacent_pairs": 560,
+  "mouth_change_pairs": 298,
+  "blind_starts": 8,
+  "best_blind_J": 1547.0471564834575,
+  "best_blind_case": "random_smooth_03",
+  "total_forward_calls": 1907,
+  "note": "Directional scans and transition associations do not establish causation or global optimality."
+}

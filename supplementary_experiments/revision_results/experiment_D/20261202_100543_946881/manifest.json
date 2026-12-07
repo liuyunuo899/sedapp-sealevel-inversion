@@ -1,0 +1,22 @@
+{
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "F:\\conda_envs\\kt-env\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "matplotlib": "3.10.3",
+  "lambda_value": 0.001,
+  "noise_fraction": 0.03,
+  "source_C": "F:\\\u5218\u96e8\u8bfa\\\u8bba\u6587\u6295\u7a3f\\sealevel\\\u8fd4\u4feebasin research\\work\\revision_results\\experiment_C\\20261202_093811_891774",
+  "source_C_manifest_sha256": "5aab1cea22fdee6e1fb504ef52e2d1f8ee83712f25b9b5e669200bc282b215fb",
+  "source_C_inputs_sha256": "36b64435525dd008c10ee2d4b6cabe259ad72828bb6c964b49b3d5d1c3c5b7f8",
+  "source_C_results_sha256": "e19a4c7091e7b395c2ac0acff7d2b49eae52324f8b8b188136905d598534bdef",
+  "hashes": {
+    "inversion.py": "d337c6767c19352e6fba86fd10255bb9b42d065498209da91cc16362bc61b970",
+    "sedapp_py.py": "14b0682753f7b05c44d211af5d2201193dac8382e0b608692e70705944b12e57",
+    "checkpoints/truth.npz": "5f3ea5bda53a4c4214e6a3998ca0691ed3e9d9fe26886798d81e8d3077060e9e",
+    "checkpoints/lam_0.001.npz": "df1e21198b0f38aa4d0e8a673c5edd0bb11c3da99e19b2f2654402758f2a87af"
+  },
+  "script_sha256": "f7420f861dd0966c65af41d2d49c959a3004595c297ef0f8b6b41bc967e6fc98",
+  "notes": "Oracle baseline has extra elevation and possibly true wet-mask information. Not full backstripping. Zero proxy is a water-depth-only diagnostic, not an iterative inversion. Matched datasets separate. Clean oracle fit unregularized; noisy fits use bounded regularized linear least squares."
+}

@@ -1,0 +1,53 @@
+[09:38:18] C0 passed: truth J=206.61177516; archive J=4741.16222225
+[09:38:18] Compatible pilot B: F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_B\20261201_150025_088064; pilot C: F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_C\20261201_154503_427497
+[09:38:18] pilot_pattern_zero: J=74710.263735, RMSE=14.473895, evaluation_budget
+[09:38:19] pilot_pattern_constant_minus20: J=305098.261457, RMSE=27.807343, evaluation_budget
+[09:38:20] pilot_pattern_constant_plus20: J=99406.118784, RMSE=15.978227, evaluation_budget
+[09:38:20] pilot_pattern_random_smooth_01: J=191846.146112, RMSE=25.514028, evaluation_budget
+[09:38:21] pilot_pattern_random_smooth_02: J=70539.698041, RMSE=13.652153, evaluation_budget
+[09:38:21] pilot_pattern_random_smooth_03: J=102871.535458, RMSE=22.056228, evaluation_budget
+[09:38:22] pilot_pattern_random_smooth_04: J=65625.356030, RMSE=13.361747, evaluation_budget
+[09:38:22] pilot_pattern_random_smooth_05: J=247546.569641, RMSE=24.396911, evaluation_budget
+[09:38:23] pilot_pattern_random_smooth_06: J=307731.237495, RMSE=32.416521, evaluation_budget
+[09:38:23] pilot_original_beam_4: J=12880.909341, RMSE=17.231137, beam_complete_not_global_certificate
+[09:38:24] pilot_original_beam_4_polished: J=2316.663325, RMSE=12.095764, evaluation_budget
+[09:38:25] pilot_original_beam_8: J=12679.676594, RMSE=17.151355, beam_complete_not_global_certificate
+[09:38:25] pilot_original_beam_8_polished: J=2254.339524, RMSE=12.075363, evaluation_budget
+[09:38:25] pilot_alt_beam_4: J=1130.822603, RMSE=7.601717, beam_complete_not_global_certificate
+[09:38:26] pilot_alt_beam_4_polished: J=235.866742, RMSE=1.228016, evaluation_budget
+[09:38:26] original_gn_constant_minus20: J=302483.575524, RMSE=28.260695, relative_objective_decrease_below_1e-5
+[09:38:27] original_gn_constant_plus20: J=22294.359357, RMSE=26.831021, relative_objective_decrease_below_1e-5
+[09:38:27] original_gn_random_smooth_01: J=159880.434481, RMSE=39.332286, relative_objective_decrease_below_1e-5
+[09:38:28] original_gn_random_smooth_02: J=77161.558451, RMSE=13.257328, relative_objective_decrease_below_1e-5
+[09:38:28] original_gn_random_smooth_03: J=1547.047156, RMSE=1.802727, relative_objective_decrease_below_1e-5
+[09:38:29] original_gn_random_smooth_04: J=29918.094669, RMSE=13.071078, relative_objective_decrease_below_1e-5
+[09:38:29] original_gn_random_smooth_05: J=55271.691089, RMSE=12.784287, stalled_no_accepted_step
+[09:38:30] original_gn_random_smooth_06: J=77492.087602, RMSE=14.895236, iteration_limit
+[09:38:30] C2: original zero-start GN recheck
+[09:39:21] original_gn_zero: J=4741.162222, RMSE=7.179729, iteration_limit
+[09:40:07] C3 FD done: truth original
+[09:40:53] C3 FD done: truth source_crossing
+[09:41:39] C3 FD done: archive original
+[09:42:25] C3 FD done: archive source_crossing
+[09:43:13] alt_gn_zero: J=206.854464, RMSE=0.231340, iteration_limit
+[09:44:01] alt_gn_constant_minus20: J=201.815190, RMSE=0.252021, iteration_limit
+[09:44:36]     [alt_gn_constant_plus20] GN stalled at iter 9 (mu=6.9e-01)
+[09:44:37] alt_gn_constant_plus20: J=202.614239, RMSE=0.197222, stalled_no_accepted_step
+[09:45:25] alt_gn_random_smooth_01: J=201.770328, RMSE=0.248812, iteration_limit
+[09:46:05]     [alt_gn_random_smooth_02] GN stalled at iter 10 (mu=2.7e-01)
+[09:46:05] alt_gn_random_smooth_02: J=206.153063, RMSE=0.224598, stalled_no_accepted_step
+[09:46:47]     [alt_gn_random_smooth_03] GN stalled at iter 11 (mu=1.1e-01)
+[09:46:47] alt_gn_random_smooth_03: J=201.668199, RMSE=0.260481, stalled_no_accepted_step
+[09:47:32]     [alt_gn_random_smooth_04] GN stalled at iter 12 (mu=4.4e-02)
+[09:47:33] alt_gn_random_smooth_04: J=201.685611, RMSE=0.260341, stalled_no_accepted_step
+[09:48:21] alt_gn_random_smooth_05: J=211.494497, RMSE=0.292294, iteration_limit
+[09:49:09]     [alt_gn_random_smooth_06] GN stalled at iter 13 (mu=1.8e-02)
+[09:49:10] alt_gn_random_smooth_06: J=201.813164, RMSE=0.262743, stalled_no_accepted_step
+[09:49:36] original_bestB_gn_restart: J=1373.914937, RMSE=1.672787, relative_objective_decrease_below_1e-5
+[09:52:14] original_bestB_continuation: J=256.542002, RMSE=0.593947, evaluation_budget
+[09:52:29]     [alt_beam_gn_refine] GN stalled at iter 3 (mu=8.6e+04)
+[09:52:30] alt_beam_gn_refine: J=201.052968, RMSE=0.227912, stalled_no_accepted_step
+[09:53:10] cross_alt_on_original_zero: J=1957.011127, RMSE=2.877548, relative_objective_decrease_below_1e-5
+[09:53:22] cross_alt_on_original_bestB: J=1858.066769, RMSE=2.497272, relative_objective_decrease_below_1e-5
+[09:54:55] cross_alt_on_original_refine: J=1835.281292, RMSE=2.882211, evaluation_budget
+[09:54:59] C v2 completed. Results saved to F:\刘雨诺\论文投稿\sealevel\返修basin research\work\revision_results\experiment_C\20261202_093811_891774

@@ -1,0 +1,3 @@
+﻿anchor,wd_matrix,z_matrix,layer_thickness_matrix,sand_fraction_matrix,porosity_matrix,shoreline_x,pass_check
+truth,0.0,0.0,0.0,0.0,0.0,0.0,True
+archive,0.0,0.0,0.0,0.0,0.0,0.0,True

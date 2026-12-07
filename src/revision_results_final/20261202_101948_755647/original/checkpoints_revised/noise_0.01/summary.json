@@ -1,0 +1,22 @@
+{
+  "case": "noise_0.01",
+  "kernel": "original",
+  "noise_sigma": 0.17013972529970608,
+  "lambda_value": 0.001,
+  "penalty": "H1",
+  "method": "multistart_GN_restart_poll",
+  "selected_start": "random_smooth_03",
+  "J": 5565.231839261903,
+  "misfit": 5564.92455655612,
+  "reg": 0.3072827057832426,
+  "roughness": 614.5654115664853,
+  "rmse": 8.061879941839099,
+  "corr": 0.9770179872359164,
+  "forward_calls": 1591,
+  "selected_path_calls": 814,
+  "screening_calls": 972,
+  "runtime": 410.6892560000124,
+  "stop": "evaluation_budget",
+  "optimality_certified": false,
+  "residual_rms": 5.274905002251756
+}

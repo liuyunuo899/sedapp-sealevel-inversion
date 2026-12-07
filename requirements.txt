@@ -1,0 +1,6 @@
+# Recorded research environment; Python 3.12.13 (64-bit Windows).
+numpy==2.5.2
+scipy==1.18.1
+matplotlib==3.10.3
+# Used by example_run.py only; reported by the author.
+pandas==2.3.2
